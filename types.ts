@@ -1,4 +1,3 @@
-
 export enum TourType {
   GION_WALK = '祇園步行',
   ARASHIYAMA_WALK = '嵐山步行',
@@ -25,6 +24,5 @@ export interface DashboardStats {
   totalRevenue: number;
   totalGuests: number;
   totalHours: number;
-  tourCounts: Record<TourType, number>;
   revenueByTour: Record<TourType, number>;
 }

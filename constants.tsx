@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { TourType, Language } from './types';
 
@@ -29,7 +28,7 @@ export const TRANSLATIONS: Record<Language, any> = {
     dashboard: '売上レポート',
     history: '履歴管理',
     revenue: '売上金額',
-    guests: 'ゲスト数',
+    guests: 'ゲスト數',
     duration: '所要時間',
     type: 'ツアー種類',
     date: '実施日',
@@ -76,28 +75,17 @@ export const TRANSLATIONS: Record<Language, any> = {
   }
 };
 
-export const CustomArrow = () => (
-  <svg className="w-4 h-4 text-slate-400 absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M19 9l-7 7-7-7" />
-  </svg>
-);
-
 export const WonderlandLogo = ({ className = "w-12 h-12" }) => (
   <div className={`relative flex items-center justify-center ${className}`}>
     <svg viewBox="0 0 100 100" className="w-full h-full">
-      {/* Outer Circle */}
       <circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" strokeWidth="2" />
-      {/* Doors Container */}
       <rect x="35" y="30" width="30" height="40" fill="none" stroke="currentColor" strokeWidth="1.5" />
-      {/* Left Door */}
       <rect x="37" y="32" width="13" height="36" fill="none" stroke="currentColor" strokeWidth="1.2" />
       <path d="M37 38h13M37 44h13M37 50h13M37 56h13M37 62h13" stroke="currentColor" strokeWidth="0.8" />
       <line x1="43.5" y1="32" x2="43.5" y2="68" stroke="currentColor" strokeWidth="0.8" />
-      {/* Right Door */}
       <rect x="50" y="32" width="13" height="36" fill="none" stroke="currentColor" strokeWidth="1.2" />
       <path d="M50 38h13M50 44h13M50 50h13M50 56h13M50 62h13" stroke="currentColor" strokeWidth="0.8" />
       <line x1="56.5" y1="32" x2="56.5" y2="68" stroke="currentColor" strokeWidth="0.8" />
-      {/* Door Knobs */}
       <circle cx="48" cy="50" r="1.5" fill="currentColor" />
       <circle cx="52" cy="50" r="1.5" fill="currentColor" />
     </svg>
